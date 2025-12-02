@@ -22,7 +22,7 @@ Gnosis is an intelligent, full-stack quizzing platform built for our university�
 ![alt text](images/image-1.png)
 
 ### 🧾 XP & Credit System
-- Users earn XP for activities like logging in and completing challenges
+- Users earn XP for completing challenges
 - Challenge Mode access is gated by a credit system:
   - 7 free credits on signup
   - Recharge via Stripe: ₹10 → 2 credits, ₹99 → 25, ₹199 → 65
